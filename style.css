@@ -467,6 +467,7 @@ body {
 /* FILTER TABS */
 .filter-tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
   background: var(--header-bg);
   padding: 4px;
@@ -543,11 +544,92 @@ body {
   width: fit-content;
 }
 
+.tag-mlops { background: rgba(59, 130, 246, 0.15); color: #60A5FA; }
 .tag-llm { background: rgba(139, 92, 246, 0.15); color: #A78BFA; }
 .tag-rag { background: rgba(6, 182, 212, 0.15); color: #67E8F9; }
 .tag-nlp { background: rgba(245, 158, 11, 0.15); color: #FCD34D; }
 .tag-dl  { background: rgba(239, 68, 68, 0.15); color: #FCA5A5; }
 .tag-ml  { background: rgba(16, 185, 129, 0.15); color: #6EE7B7; }
+
+/* CAREER OBJECTIVE */
+.objective-box {
+  background: var(--header-bg);
+  border: 1px solid var(--card-border);
+  border-left: 4px solid var(--primary-accent);
+  border-radius: 10px;
+  padding: 16px 20px;
+  font-size: 0.94rem;
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* GITHUB REPOSITORIES GRID */
+.github-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+}
+
+.github-card {
+  background: var(--header-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 16px;
+  text-decoration: none;
+  color: var(--text-main);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  transition: all 0.25s ease;
+}
+
+.github-card:hover {
+  border-color: var(--primary-accent);
+  transform: translateY(-2px);
+}
+
+.github-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.github-card-title {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--primary-accent);
+  word-break: break-word;
+}
+
+.github-card p {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.github-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.lang-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+  background: var(--primary-accent);
+}
+
+.github-cta {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-end;
+}
 
 .project-link {
   color: var(--text-muted);
@@ -671,7 +753,7 @@ body {
     padding: 0 !important;
     margin: 0 !important;
   }
-  .project-card, .strength-card, .skill-category {
+  .project-card, .strength-card, .skill-category, .objective-box, .github-card {
     background: #fff !important;
     border: 1px solid #ddd !important;
   }
